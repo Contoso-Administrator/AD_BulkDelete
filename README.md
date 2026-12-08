@@ -57,7 +57,7 @@ Delete these 2 computer object(s)? This cannot be undone without the AD Recycle 
 Before running the script, the attached CSV file called "computers.csv" must also be in the same directory as the script.  The CSV must have a **`Name`** column that contains the short computer hostname (not FQDN) per row for all computers that are to be deleted. 
 <br />
 
-![[Pasted image 20261208112532.png]]
+<img width="156" height="323" alt="image" src="https://github.com/user-attachments/assets/412923a9-ebc8-42b7-9bab-55f20310a635" />
 <br />
 
 AD_BulkDelete has two parameters that can be used if either the default CSV or logging parameters need to be changed. The default parameters are set to the same directory as the script.
