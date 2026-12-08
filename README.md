@@ -17,8 +17,6 @@ A PowerShell tool that bulk deletes Active Directory computer objects (along wit
 ```
 <br />
 
----
-
 ## <ins>Workflow</ins>
 
 AD_BulkDelete reads computer names from a simple one-column CSV file called "computers.csv" that is in the same directory as the script. Before processing, it cleans the input by trimming whitespace, skipping blank rows and removing duplicates. It then checks that each computer exists in Active Directory before asking for Yes/No confirmation. The preview shows the Name, Enabled status, Last Logon Date, operating system and Distinguished Name of every object that will be deleted. After preview confirmation, the script deletes each computer recursively  which also removes child objects such as BitLocker recovery information. Every action is written to a timestamped log file that is created in the same directory that the script is in.
