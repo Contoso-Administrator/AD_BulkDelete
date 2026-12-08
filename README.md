@@ -73,9 +73,6 @@ AD_BulkDelete has two parameters that can be used if either the default CSV or l
 ```
 <br />
 
-> [!NOTE]
-> Relative paths (`.\`) are resolved from your **current working directory**, not from the script's folder. Run the script from its own folder or use full paths.
-
 ## Logging
 
 Each log line uses this format:
