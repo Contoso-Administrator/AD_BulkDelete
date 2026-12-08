@@ -51,7 +51,6 @@ Delete these 2 computer object(s)? This cannot be undone without the AD Recycle 
 > [!WARNING]
 > This script permanently deletes AD objects and associated child records. If the **Recycle Bin** is not enabled in your domain, the deleted objects cannot be easily restored.
 
----
 ## Usage
 
 Before running the script, the attached CSV file called "computers.csv" must also be in the same directory as the script.  The CSV must have a **`Name`** column that contains the short computer hostname (not FQDN) per row for all computers that are to be deleted. 
