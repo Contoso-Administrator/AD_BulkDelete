@@ -75,11 +75,7 @@ AD_BulkDelete has two parameters that can be used if either the default CSV or l
 
 ## Logging
 
-Each log line uses this format:
-
-```
-yyyy-MM-dd HH:mm:ss [LEVEL] Message
-```
+Each log line uses this format: `yyyy-MM-dd HH:mm:ss [LEVEL] Message`
 <br />
 
 | Level     | Meaning                                   | Console Color    |
