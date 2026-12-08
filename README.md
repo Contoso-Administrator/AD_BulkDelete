@@ -73,6 +73,9 @@ AD_BulkDelete has two parameters that can be used if either the default CSV or l
 ```
 <br />
 
+> [!NOTE]
+> Make sure to execute this scrapt with an account that has Active Directory permissions to delete computers.
+
 ## Logging
 
 Default logging is saved in the same directory that the script is executed in with the name `Remove-ADComputers_yyyyMMdd_HHmmss.log`. Each log line uses this format: `yyyy-MM-dd HH:mm:ss [LEVEL] Message`.
