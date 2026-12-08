@@ -75,7 +75,7 @@ AD_BulkDelete has two parameters that can be used if either the default CSV or l
 
 ## Logging
 
-Default logging is saved in the same directory that the script is executed in with the name `Remove-ADComputersyyyyMMdd_HHmmss.log`. Each log line uses this format: `yyyy-MM-dd HH:mm:ss [LEVEL] Message`.
+Default logging is saved in the same directory that the script is executed in with the name `Remove-ADComputers_yyyyMMdd_HHmmss.log`. Each log line uses this format: `yyyy-MM-dd HH:mm:ss [LEVEL] Message`.
 <br />
 
 | Level     | Meaning                                   | Console Color    |
