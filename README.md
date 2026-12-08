@@ -59,6 +59,7 @@ Before running the script, the attached CSV file called "computers.csv" must als
 
 <img width="156" height="323" alt="image" src="https://github.com/user-attachments/assets/412923a9-ebc8-42b7-9bab-55f20310a635" />
 <br />
+<br />
 
 AD_BulkDelete has two parameters that can be used if either the default CSV or logging parameters need to be changed. The default parameters are set to the same directory as the script.
 
