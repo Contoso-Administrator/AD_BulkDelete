@@ -24,8 +24,8 @@ AD_BulkDelete reads computer names from a simple one-column CSV file called "com
 
 ```mermaid
 flowchart LR
-    A[AD_BulkDelete reads the csv file] --> B[AD checks & deletion preveiw]
-    B --> C[Yes/No deletion confirmation] --> D[Computers and their child objects are deleted]
+    A[AD_BulkDelete reads the csv file] --> B[AD check]
+    B --> C[Yes/No deletion preview] --> D[Computers and their child objects are deleted]
 ```
 <br />
 
