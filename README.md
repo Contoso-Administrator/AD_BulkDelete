@@ -29,7 +29,7 @@ flowchart LR
 ```
 <br />
 
-<ins>example:</ins>
+Example:
 ```
 Unique computer names in CSV: 3
 Found: PC-001234 (CN=PC-001234,OU=Computers,DC=domain,DC=com)
@@ -87,7 +87,7 @@ Default logging is saved in the same directory that the script is executed in wi
 | `SUCCESS` | Computer removed                          | Green            |
 <br />
 
-<ins>example:</ins>
+Example:
 ```
 2026-12-08 09:41:02 [INFO] ===== BulkDelete started by DOMAIN\jdoe on ADMIN-PC01 =====
 2026-12-08 09:41:02 [INFO] CSV: .\computers.csv
