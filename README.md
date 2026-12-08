@@ -116,6 +116,7 @@ yyyy-MM-dd HH:mm:ss [LEVEL] Message
 ---
 
 ><h3>Requirements</h3>
+>
 >- Windows PowerShell 5.1 or higher
 >- Active Directory permissions and access
 >- Rights to delete computer objects, plus their child objects, in the target OUs
